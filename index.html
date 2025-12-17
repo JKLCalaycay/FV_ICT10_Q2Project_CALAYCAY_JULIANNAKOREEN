@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap" rel="stylesheet">
+    <title>Disney University</title>
+
+<style>
+.page1 {
+  background: #fff5f5;
+  padding: 30px;
+  margin-top: 40px;
+  border-radius: 12px;
+  width: 50%;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.btn-primary {
+    background-color: #ff69b4; /* Pink button color */
+    border-color: #ff69b4;
+}
+.btn-primary:hover {
+    background-color: #e35a9d;
+    border-color: #e35a9d;
+}
+
+h1 {
+	background-image: url(https://i.pinimg.com/736x/e2/37/94/e2379400ca5b3b775a40573cb61a6a15.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	text-align: center;
+	color: white;
+	font-family: fantasy;
+	font-weight: bold;
+		
+}
+body {
+    background-color: lavenderblush;
+}
+
+</style>
+
+</head>
+<body>
+
+	<br>
+
+	<h1>
+		<br><br>
+
+		<p style="font-size: 100px;">୨ Disney School of Cats ୧</p>
+		<p>"A place where kittens can develop their understanding"</p>
+        <P>est. 2025</P>
+		<p>∘₊✧───∘────────────────────────∘──✧₊∘</p>
+
+		<br><br>
+	</h1>
+
+  <py-script src="main.py"></py-script>
+
+  <center>
+  <div class="page1">
+    <div class="calculator">
+
+      <h1>STUDENT GRADE CALCULATOR</h1>
+
+      <h2>Enter your name</h2>
+      <div class="mb-3">
+        <p>First Name:</p>
+        <input type="text" id="first_name" placeholder="Enter your first name">
+      </div>
+      <div class="mb-3">
+        <p>Last Name:</p>
+        <input type="text" id="last_name" placeholder="Enter your last name">
+      </div>
+
+      <h2>Enter your grades (0-100)</h2> <!-- this is where the person enters their grades-->
+      <div class="row">
+        <div class="col-6 mb-3"><p>Science:</p><input type="number" id="sci" min="0" max="100"></div>
+        <div class="col-6 mb-3"><p>Math:</p><input type="number" id="math" min="0" max="100"></div>
+        <div class="col-6 mb-3"><p>English:</p><input type="number" id="eng" min="0" max="100"></div>
+        <div class="col-6 mb-3"><p>ICT:</p><input type="number" id="ict" min="0" max="100"></div>
+        <div class="col-6 mb-3"><p>Filipino:</p><input type="number" id="fil" min="0" max="100"></div>
+        <div class="col-6 mb-3"><p>PE:</p><input type="number" id="pe" min="0" max="100"></div>
+      </div>
+      <br>
+
+      <button type="submit" py-click="general_weighted_average" class="btn btn-primary">Get the Average!</button>
+
+      <hr>
+      <div id="student_info" class="mb-2"></div>
+      <div id="summary" class="mb-2"></div>
+      <div id="output" style="font-size: 1.2em; font-weight: bold;"></div>
+      <br>
+
+      <hr>
+      <h1>CLUB INFORMATION</h1> <!-- these are the clubs and their values for the main.py file-->
+
+      <p>Select a club to view its details:</p>
+      <select id="club_selected" class="form-select" py-input="club_info_stuff">
+        <option value="0">--- Select a Club ---</option>
+        <option value="1">Marching Band Club</option>
+        <option value="2">Glee Club</option>
+        <option value="3">Dance Club</option>
+        <option value="4">Math Club</option>
+        <option value="5">Science Club</option>
+        <option value="6">Social Studies Club</option>
+        <option value="7">Communication Arts Club</option>
+        <option value="8">COCC</option>
+        <option value="9">Volleyball Varsity</option>
+        <option value="10">Basketball Varsity</option>
+      </select>
+      <br>
+      
+      <div id="info_output" class="text-start p-3 border rounded">
+        Select a club from the list above to see details!
+      </div>
+
+    </div>
+  </div>
+  </center>
+</body>
+</html>
