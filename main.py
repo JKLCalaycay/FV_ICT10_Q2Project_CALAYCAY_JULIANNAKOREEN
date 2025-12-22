@@ -169,7 +169,7 @@ def general_weighted_average (e): #this is where the calculations for the grades
         filipino = float(document.getElementById('fil').value)
         PE = float(document.getElementById('pe').value)
     except ValueError:
-        display("Error: Please ensure all grade fields have a valid number.", target="output"). #this will prevent the person fro entering an invalid grade
+        display("Error: Please ensure all grade fields have a valid number.", target="output") #this will prevent the person fro entering an invalid grade
         return 
 
     subjects = ["Science", "Math", "English", "ICT", "Filipino", "PE"]
